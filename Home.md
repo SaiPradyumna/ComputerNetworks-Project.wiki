@@ -46,3 +46,8 @@ Now update ssthresh with bandwidthdelay
 
 ### Week4(3 Nov-9 Nov):
 Completed modifying slow start code and tested for it in fifth.cc.Some unexpected outputs were generated.Approached TA's to discuss about the errors in output.Parallely we started modifying fast retransmit phase.
+Completed slowstart.
+
+### Week5(10 Nov-till date)
+Implemented fast retransmit and tested it on ffth.cc.
+
