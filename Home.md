@@ -49,5 +49,5 @@ Completed modifying slow start code and tested for it in fifth.cc.Some unexpecte
 Completed slowstart.
 
 ### Week5(10 Nov-till date)
-Implemented modified fast retransmit and tested it on ffth.cc.
+Implemented modified fast retransmit and tested it on ffth.cc.Trying to analyse graphs produced by fifth.cc in wireshark
 
